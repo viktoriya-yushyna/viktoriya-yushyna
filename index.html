@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Безпечна мережа — шкільний проєкт</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1b2233;--muted:#5b6478;--accent:#2f6bff;--accent2:#7a4dff;--ok:#1e9e5a;--bad:#d64545;--warn:#e0a021;--line:#dfe4ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1420;--card:#192032;--text:#e8ecf5;--muted:#9aa5bd;--accent:#6c97ff;--accent2:#a58bff;--line:#2a344d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#192032;--text:#e8ecf5;--muted:#9aa5bd;--accent:#6c97ff;--accent2:#a58bff;--line:#2a344d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:10px 16px;overflow-x:auto;z-index:5}
+nav a{color:var(--text);text-decoration:none;padding:6px 12px;border-radius:20px;white-space:nowrap;font-size:14px}
+nav a:hover{background:var(--bg);color:var(--accent)}
+header{padding:56px 20px;text-align:center;color:#fff;background:linear-gradient(135deg,#2f6bff,#7a4dff)}
+header h1{margin:0 0 10px;font-size:clamp(28px,6vw,46px)}
+header p{margin:0 auto;max-width:560px;opacity:.95}
+main{max-width:860px;margin:0 auto;padding:20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0}
+h2{margin:0 0 6px;font-size:24px}
+.sub{color:var(--muted);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+.tile b{display:block;margin-bottom:4px}
+input[type=text]{width:100%;padding:12px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
+.bar{height:10px;border-radius:6px;background:var(--line);margin:12px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--bad);transition:width .25s,background .25s}
+ul.chk{list-style:none;padding:0;margin:10px 0 0;font-size:14px;color:var(--muted)}
+ul.chk li::before{content:"○ "}
+ul.chk li.on{color:var(--ok)}
+ul.chk li.on::before{content:"✓ "}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:10px 18px;background:var(--accent);color:#fff;margin:4px 6px 4px 0}
+button.alt{background:var(--bg);color:var(--text);border:1px solid var(--line)}
+.q{font-size:18px;margin:12px 0}
+.news{border-left:4px solid var(--accent2);padding:10px 14px;background:var(--bg);border-radius:0 10px 10px 0;margin:10px 0}
+#fb{min-height:48px;margin-top:10px;font-weight:500}
+.good{color:var(--ok)}.badc{color:var(--bad)}
+.tips{counter-reset:t;list-style:none;padding:0;margin:0}
+.tips li{counter-increment:t;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line)}
+.tips li:last-child{border:0}
+.tips li::before{content:counter(t);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:30px;font-weight:600}
+footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:14px}
+</style>
+</head>
+<body>
+<nav><a href="#home">Головна</a><a href="#fakes">Фейки</a><a href="#pass">Паролі</a><a href="#quiz">Тест</a><a href="#etiquette">Етикет</a><a href="#about">Про проєкт</a></nav>
+
+<header id="home">
+<h1>🛡️ Безпечна мережа</h1>
+<p>Як не потрапити на фейки, захистити акаунти та поводитися в інтернеті так, щоб не шкодити собі й іншим.</p>
+</header>
+
+<main>
+<section id="fakes">
+<h2>Як розпізнати фейк</h2>
+<p class="sub">П’ять швидких перевірок перед тим, як повірити або поширити новину.</p>
+<div class="grid">
+<div class="tile"><b>1. Джерело</b>Хто це написав? Чи є в нього сайт, автор, контакти? Анонімні канали — тривожний знак.</div>
+<div class="tile"><b>2. Емоції</b>Якщо текст кричить і лякає великими літерами, його мета — викликати емоцію, а не інформувати.</div>
+<div class="tile"><b>3. Інші джерела</b>Чи пишуть про це надійні медіа? Якщо подію бачить лише один сайт — перевіряй далі.</div>
+<div class="tile"><b>4. Дата й фото</b>Старе фото часто видають за свіже. Використай пошук за зображенням, щоб знайти оригінал.</div>
+<div class="tile"><b>5. Пауза</b>Не поспішай ділитися. Фейки живуть тільки доки їх репостять.</div>
+</div>
+</section>
+
+<section id="pass">
+<h2>Перевір свій пароль</h2>
+<p class="sub">Пароль нікуди не надсилається — перевірка відбувається тільки у твоєму браузері. Не вводь сюди свій справжній пароль, краще придумай схожий.</p>
+<input type="text" id="pw" placeholder="Введи тестовий пароль" autocomplete="off">
+<div class="bar"><i id="bar"></i></div>
+<div id="lvl"><b>Надійність:</b> —</div>
+<ul class="chk" id="chk">
+<li data-r="len">Щонайменше 12 символів</li>
+<li data-r="low">Малі літери</li>
+<li data-r="up">Великі літери</li>
+<li data-r="num">Цифри</li>
+<li data-r="sym">Спеціальні символи (!?#…)</li>
+</ul>
+<p class="sub" style="margin-top:14px">💡 Найкраща порада: довга фраза з кількох слів, наприклад «синя-черепаха-їсть-борщ-у-5». І окремий пароль для кожного сервісу.</p>
+</section>
+
+<section id="quiz">
+<h2>Фейк чи правда?</h2>
+<p class="sub">Міні-гра на 5 запитань. Спробуй вгадати.</p>
+<div id="game"></div>
+</section>
+
+<section id="etiquette">
+<h2>Етикет і правила в мережі</h2>
+<ol class="tips">
+<li><b>Пиши так, як сказав би в очі.</b> За екраном теж людина.</li>
+<li><b>Не публікуй чужі фото без дозволу</b>, особливо однокласників і друзів.</li>
+<li><b>Не ділися особистим:</b> адресою, номером школи, графіком, фото документів.</li>
+<li><b>Увімкни двоетапну автентифікацію</b> для пошти й соцмереж.</li>
+<li><b>Не переходь за підозрілими посиланнями</b> і не вводь дані на сайтах «призів і подарунків».</li>
+<li><b>Якщо цькують або шантажують</b> — зроби скриншот, не відповідай і розкажи дорослим або вчителю.</li>
+</ol>
+</section>
+
+<section id="about">
+<h2>Про проєкт</h2>
+<p>Це шкільний проєкт з інформатики про цифрову грамотність. Мета — показати прості правила, які допомагають безпечно користуватися інтернетом.</p>
+<p><b>Автор:</b> Вікторія Юшина, 8 клас</p>
+<p class="sub">Корисні ресурси: StopFake, VoxCheck, «На щит» (перевірка фактів), сайт Кіберполіції України.</p>
+</section>
+</main>
+<footer>© Шкільний проєкт · Безпечна мережа</footer>
+
+<script>
+(function(){
+var rules={len:function(p){return p.length>=12},low:function(p){return /[a-zа-яіїєґ]/.test(p)},up:function(p){return /[A-ZА-ЯІЇЄҐ]/.test(p)},num:function(p){return /\d/.test(p)},sym:function(p){return /[^\w\sа-яіїєґА-ЯІЇЄҐ]|_/.test(p)}};
+var pw=document.getElementById("pw"),bar=document.getElementById("bar"),lvl=document.getElementById("lvl"),items=document.querySelectorAll("#chk li");
+pw.addEventListener("input",function(){
+var p=pw.value,n=0;
+items.forEach(function(li){var ok=rules[li.dataset.r](p);li.classList.toggle("on",ok);if(ok)n++});
+if(p.length>=16&&n>=3)n=Math.max(n,4);
+if(!p)n=0;
+var names=["—","Дуже слабкий","Слабкий","Середній","Добрий","Відмінний"];
+var cols=["#d64545","#d64545","#e07a21","#e0a021","#7ab32e","#1e9e5a"];
+bar.style.width=(n*20)+"%";bar.style.background=cols[n];
+lvl.innerHTML="<b>Надійність:</b> "+names[n];
+});
+
+var Q=[
+{t:"«Терміново! Банк блокує картки. Перейди за посиланням і введи дані, щоб розблокувати».",a:false,e:"Фейк (фішинг). Банки не просять вводити дані карти за посиланням у повідомленні."},
+{t:"Сайт має замочок у адресному рядку (https), тому він точно безпечний.",a:false,e:"Не обов’язково. Замочок означає лише шифрування зʼєднання, а шахраї теж можуть його мати."},
+{t:"Двоетапна автентифікація значно ускладнює злам акаунта навіть при витоку пароля.",a:true,e:"Правда. Без другого кроку (код, застосунок) зловмисник не зайде."},
+{t:"Якщо новину поширили тисячі людей, вона точно правдива.",a:false,e:"Фейк. Кількість репостів нічого не доводить, а фейки часто поширюються швидше правди."},
+{t:"Для кожного важливого сервісу варто мати окремий пароль.",a:true,e:"Правда. Якщо один сайт зламають, інші акаунти залишаться захищеними."}
+];
+var i=0,score=0,g=document.getElementById("game");
+function show(){
+if(i>=Q.length){g.innerHTML="<p class='q'>Результат: <b>"+score+" з "+Q.length+"</b> "+(score>=4?"🏆 Ти справжній кіберзахисник!":score>=3?"👍 Непогано, але є що повторити.":"📚 Перечитай розділи вище та спробуй ще раз.")+"</p><button id='re'>Грати ще раз</button>";
+document.getElementById("re").onclick=function(){i=0;score=0;show()};return}
+g.innerHTML="<div class='news'>"+(i+1)+"/"+Q.length+"</div><p class='q'>"+Q[i].t+"</p><button id='b1'>✅ Правда</button><button id='b0' class='alt'>❌ Фейк</button><div id='fb'></div>";
+function ans(v){
+var ok=v===Q[i].a;if(ok)score++;
+document.getElementById("b1").disabled=true;document.getElementById("b0").disabled=true;
+document.getElementById("fb").innerHTML="<span class='"+(ok?"good":"badc")+"'>"+(ok?"Вірно! ":"Не зовсім. ")+"</span>"+Q[i].e+"<br><button id='nx'>Далі →</button>";
+document.getElementById("nx").onclick=function(){i++;show()};
+}
+document.getElementById("b1").onclick=function(){ans(true)};
+document.getElementById("b0").onclick=function(){ans(false)};
+}
+show();
+})();
+</script>
+</body>
+</html>
